@@ -2,7 +2,7 @@
 
 **`Estudante do Ensino Médio e Técnico em Desenvolvimento de Sistemas — IFSul`**
 
-Estudante do último ano do Técnico em Desenvolvimento de Sistemas, com grande interesse em ingressar no ensino superior na área de Tecnologia. Possuo experiência prática como Jovem Aprendiz de TI na Fundação Hospitalar Getúlio Vargas (FHGV), atuando em mapeamento e melhoria de processos (BPMN), desenvolvimento de aplicações internas na plataforma Zeev e criação de interfaces front-end em React. Tenho base sólida em Java, Programação Orientada a Objetos e banco de dados (SQL), além de inglês intermediário (B2). Estou sempre em busca de novos aprendizados e oportunidades de colaborar em equipe.
+Estudante do último ano do Técnico em Desenvolvimento de Sistemas, com grande interesse em ingressar no ensino superior na área de Tecnologia. Possuo experiência prática como Jovem Aprendiz de TI na Fundação Hospitalar Getúlio Vargas (FHGV), atuando em mapeamento e melhoria de processos (BPMN), desenvolvimento de aplicações internas na plataforma Zeev e criação de interfaces front-end em React. Tenho base sólida em Java, Programação Orientada a Objetos e banco de dados (SQL), além de inglês intermediário (B1). Estou sempre em busca de novos aprendizados e oportunidades de colaborar em equipe.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/luiza-demoliner" target="_blank">
@@ -119,7 +119,7 @@ Atuação em Desenvolvimento de Sistemas, com foco em mapeamento e melhoria de p
 <p align="left">
 🔹 <b>Geração Caldeira - Trilha Java</b> | Instituto Caldeira (2025) - 120 horas de formação em Java e tecnologias relacionadas<br>
 🔹 <b>Hackathon - Projeto em Equipe</b> (2025) - Desenvolvimento de solução voltada à terceira idade em evento de 24 horas<br>
-🔹 <b>Inglês Intermediário (B2)</b> - Nordeway English School (em andamento desde 2024)<br>
+🔹 <b>Inglês Intermediário (B1)</b> - Nordeway English School (em andamento desde 2024)<br>
 🔹 <b>NAI - IFSul</b> (2023–2025) - Apoio na gestão das redes sociais do Núcleo de Assuntos Internacionais
 </p>
 
